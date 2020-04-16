@@ -1,3 +1,6 @@
+[[/images/phw-logo.png]] [[/images/uob-logo.png]]
+
+
 This project is a collaboration between Public Health Wales (PHW) and the Dynamic Genetics group at the University of Bristol's MRC Integrative Epidemiology Unit.
 
 We aim to explore how we can use open data sources to understand the extent of community support in Wales during the COVID-19 pandemic, with the hope that this might inform public support agencies to best direct their efforts. 
