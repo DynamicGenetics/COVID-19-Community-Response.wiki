@@ -1,5 +1,5 @@
-[[/images/uob-logo.png]]
-<img src=[[/images/phw-logo.png]] width="100">
+<img src="https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/images/phw-logo.png" width="100">
+<img src="https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/images/uob-logo.png" width="100">
 
 This project is a collaboration between Public Health Wales (PHW) and the Dynamic Genetics group at the University of Bristol's MRC Integrative Epidemiology Unit.
 
