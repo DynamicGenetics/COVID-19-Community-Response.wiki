@@ -1,5 +1,5 @@
-[[/images/phw-logo.png]] [[/images/uob-logo.png]]
-
+[[/images/uob-logo.png]]
+<img src=[[/images/phw-logo.png]] width="100">
 
 This project is a collaboration between Public Health Wales (PHW) and the Dynamic Genetics group at the University of Bristol's MRC Integrative Epidemiology Unit.
 
