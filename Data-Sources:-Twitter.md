@@ -8,7 +8,7 @@ The Twitter data is then processed using a series of scripts in the `tweet-proce
 
 As an initial pass we are including tweets which contain the following terms:   
 
-Any AND combination for the following:
+Any AND combination for the following:  
 "help"  
 "shop | food | medic | pharmac"  
 "street | neighbour | road | village"   
