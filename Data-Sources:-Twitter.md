@@ -7,6 +7,7 @@ The bounding boxes used are presented below:
 The Twitter data is then processed using a series of scripts in the `tweet-processing` files. 
 
 As an initial pass we are including tweets which contain the following terms:   
+
 Any AND combination for the following:
 "help"  
 "shop | food | medic | pharmac"  
