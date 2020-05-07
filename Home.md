@@ -5,7 +5,7 @@
   
 
    
-## Welcome to the wiki page for the COVID-19 Community Response Project
+## Welcome to the COVID-19 Community Response Wiki
 
 The pages found here will tell you about the data that is presented on the dashboard, where we found it and how calculations on the dashboard are made. You can browse the pages through the sidebar on the right hand side.
 
