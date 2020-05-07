@@ -3,4 +3,4 @@ The main source of community support data at present is the data collected by [P
 * Halo coronavirus communities (kindly provided by Halo)
 * Council community hubs (crowdsourced by @boffbowsh)
  
-Please see their website for more detail on their methodology. 
+Please [see their website](https://www.policecoders.org/home/covid-19/communities) for more detail on their methodology. 
