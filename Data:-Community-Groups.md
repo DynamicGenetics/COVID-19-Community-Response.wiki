@@ -9,5 +9,6 @@ We use this data as points on the map, to show the exact recorded locations of e
 
 **Advantages**:
 * Provides exact locations of community support groups, as registered by the groups themselves.  
+
 **Disadvantages**:  
 * Not all community support groups will be registered through the sources used through this application. 
