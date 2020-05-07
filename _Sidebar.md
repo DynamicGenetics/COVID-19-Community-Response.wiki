@@ -1,8 +1,12 @@
 * [Home](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Home)
 * [Team](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Team)
 * [Variables and Data](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources)
-  * [Community Support](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Community-Support)
+  * Community Support
+      * [Community Groups](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Community-Support)
       * [Twitter](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Twitter)
-  * [Community Challenges](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-COVID-Vulnerability)
+      * [Community Cohesion](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Community-Cohesion)
+  * Community Challenges
+      * [Vulnerable Population](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Vulnerable-Population)  
+      * [Shielding Population](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Shielding-Population)
 * Map Methodology
 * Code Repository
