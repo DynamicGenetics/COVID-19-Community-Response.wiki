@@ -2,15 +2,15 @@ This project is a collaboration between the [Research & Evaluation Division at P
 
 **Team (Dynamic Genetics)**  
 Nina Di Cara  
-Chris Moreno-Stokoe
-Benjamin Woolf
-Jessica Armitage
-Dr Al Tanner  
+Chris Moreno-Stokoe  
+Benjamin Woolf  
+Jessica Armitage  
+Dr Al Tanner   
 Dr Valerio Maggio  
 Dr Oliver Davis  
 
 **Team (Public Health Wales)**  
 Dr Alisha Davies  
-Dr Jiao Song
-Lucia Homolova   
-Elysha Rhys-Sambrook  
+Dr Jiao Song  
+Lucia Homolova    
+Elysha Rhys-Sambrook   
