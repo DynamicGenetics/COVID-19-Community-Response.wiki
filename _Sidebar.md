@@ -2,7 +2,7 @@
 * [Team](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Team)
 * [Variables and Data](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources)
   * Community Support
-      * [Community Groups](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Community-Support)
+      * [Community Groups](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Community-Groups)
       * [Twitter](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Twitter)
       * [Community Cohesion](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Community-Cohesion)
   * Community Challenges
