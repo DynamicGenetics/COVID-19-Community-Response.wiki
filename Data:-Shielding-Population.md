@@ -1,1 +1,1 @@
-To Do 
+Data about the shielding population was provided directly by Public Health Wales as a count of the number of people in each area who were identified by the NHS as being at very high risk, and were sent a letter advising them to self-isolate. 
