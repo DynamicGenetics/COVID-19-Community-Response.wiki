@@ -9,4 +9,4 @@
       * [Vulnerable Population](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Vulnerable-Population)  
       * [Shielding Population](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data:-Shielding-Population)
 * Map Methodology
-* Code Repository
+* [Code Repository](https://github.com/DynamicGenetics/COVID-19-Community-Response/)
