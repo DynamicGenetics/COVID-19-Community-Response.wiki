@@ -12,9 +12,11 @@ This is an overview of the code involved in the scraper (downloader) which obtai
 ## `phw_scrape(output_path)`
 
 **Description**
+
 Downloads PHW dashboard data Excel file, saves to `output_path `as xlsx
 
-**Paramaters**
+**Parameters**
+
 `output_path`= File path to raw data output location
 
 
@@ -24,7 +26,7 @@ Downloads PHW dashboard data Excel file, saves to `output_path `as xlsx
 
 Returns the area code for a local area when given the name used in the PHW statement
 
-**Paramaters**
+**Parameters**
 
 `laName`= Local area name
 
@@ -35,7 +37,7 @@ Returns the area code for a local area when given the name used in the PHW state
 
 Convert xlsx data into csv formatted to be consistent with the data pipeline is expecting (e.g., expected column names)
 
-**Paramaters**
+**Parameters**
 
 `input_path`= File path to raw data location
 `output_path`= File path to cleaned data output location
