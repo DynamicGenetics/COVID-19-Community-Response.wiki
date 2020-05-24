@@ -3,6 +3,7 @@ This is an overview of the code involved in the group_count method of counting t
 # Summary:
 1. Load welsh boundaries
 2. Identify the number of community support groups within each geographical area
+3. Output results as csv
 
 This was conducted at both Local Authority (LA) and Lower Layer Super Output Area level (LSOA)
 
