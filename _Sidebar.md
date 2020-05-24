@@ -6,5 +6,4 @@
     * [police_scraper](https://github.com/DynamicGenetics/COVID-19-Community-Response/wiki/Scrapers:-Community-Groups)
 * Analysis
     * [Group count by area](https://github.com/DynamicGenetics/COVID-19-Community-Response/wiki/Scrapers:-Group-Count)
-* Map Methodology
 * [Code Repository](https://github.com/DynamicGenetics/COVID-19-Community-Response/)
