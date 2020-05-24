@@ -1,6 +1,6 @@
 * [Home](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Home)
 * [Team](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Team)
-* [Variables and Data](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources)
+* [Data](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources)
   * Community Support
       * [Community Groups](https://github.com/DynamicGenetics/COVID-19-Community-Response/wiki/Data:-Community-Groups)
       * [Twitter](https://github.com/DynamicGenetics/Covid-Communities-Map/wiki/Data-Sources:-Twitter)
