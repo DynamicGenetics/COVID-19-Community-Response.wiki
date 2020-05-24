@@ -5,8 +5,8 @@
   
 
    
-## Welcome to the COVID-19 Community Response Wiki
+## Welcome to the COVID-19 Community Response Code Wiki
 
-The pages found here will tell you about the data that is presented on the dashboard, where we found it and how calculations on the dashboard are made. You can browse the pages through the sidebar on the right hand side.
+The pages found here will tell you about the code used to obtain, analyse and map data in effort to identify vulnerable communities in wales during the COVID-19 pandemic. You can browse the pages through the sidebar on the right hand side.
 
 
